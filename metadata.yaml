@@ -1,0 +1,8 @@
+name: astrbot_plugin_sticker_skip
+desc: "发图片照常读图，发表情包不送进视觉模型；表情包只作为文字提示保留"
+short_desc: "表情包不读图，正常图片照读"
+author: DaFeiYu
+version: 1.0.0
+display_name: 表情包免读
+repo: https://github.com/xiafi217-vi/astrbot_plugin_sticker_skip
+astrbot_version: ">=4.11,<5"

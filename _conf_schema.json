@@ -1,0 +1,48 @@
+{
+  "enabled": {
+    "type": "bool",
+    "description": "启用表情包免读",
+    "default": true,
+    "hint": "关闭后所有图片（包括表情包）都会照常送给模型识别。"
+  },
+  "enable_private": {
+    "type": "bool",
+    "description": "私聊生效",
+    "default": true,
+    "hint": "关掉后私聊里的表情包照常送给模型，只影响私聊。"
+  },
+  "enable_group": {
+    "type": "bool",
+    "description": "群聊生效",
+    "default": true,
+    "hint": "关掉后群聊里的表情包照常送给模型，只影响群聊。"
+  },
+  "skip_sticker": {
+    "type": "bool",
+    "description": "不读表情包",
+    "default": true,
+    "hint": "识别 sub_type=1（表情包）、sub_type=7（QQ 自带小黄脸）、emoji_id、[嘿嘿] 这类 summary 标记，这些图片不再送进视觉模型。"
+  },
+  "skip_gif": {
+    "type": "bool",
+    "description": "不读动图（.gif）",
+    "default": false,
+    "hint": "有些表情包是用户直接发的 gif 文件，没有表情包标记；打开后按扩展名一起跳过。"
+  },
+  "mode": {
+    "type": "string",
+    "description": "表情包的处理方式",
+    "options": [
+      "marker",
+      "remove"
+    ],
+    "default": "marker",
+    "hint": "marker：替换成一句文字标记，模型知道「对方发了个表情包」但看不到图；remove：直接丢掉，只发一个表情包时不会触发回复。"
+  },
+  "marker_text": {
+    "type": "string",
+    "description": "替换后的文字标记",
+    "default": "[表情包]",
+    "hint": "仅在 marker 模式下生效。"
+  }
+}
