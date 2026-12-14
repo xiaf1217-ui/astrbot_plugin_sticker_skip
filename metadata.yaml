@@ -4,5 +4,5 @@ short_desc: "表情包不读图，正常图片照读"
 author: DaFeiYu
 version: 1.0.0
 display_name: 表情包免读
-repo: https://github.com/xiafi217-vi/astrbot_plugin_sticker_skip
+repo: https://github.com/xiaf1217-ui/astrbot_plugin_sticker_skip
 astrbot_version: ">=4.11,<5"
